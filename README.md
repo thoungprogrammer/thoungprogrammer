@@ -1,7 +1,7 @@
 # Hi, I'm Morn Chanthoung 👋
 
 <p align="center">
-  <img src="https://giffiles.alphacoders.com/221/221239.gif" height=50%/>
+  <img src="https://giffiles.alphacoders.com/221/221239.gif" height=100%/>
 </p>
 
 <h3 align="center">Software Engineer | ITE Student</h3>
