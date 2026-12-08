@@ -1,7 +1,7 @@
-# Hi, I'm Morn Chanthoung 👋
+<img width="640" height="356" alt="image" src="https://github.com/user-attachments/assets/8a32c159-307e-43d4-a3eb-52511cca27af" /><img width="640" height="356" alt="image" src="https://github.com/user-attachments/assets/b8a75a91-eec6-46ee-bf5a-7354708e8525" /># Hi, I'm Morn Chanthoung 👋
 
 <p align="center">
-  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExd3luYTgycGNxamFhYnd0OGFtMHB5azVwbGthYm40eHd1ZDljNG40dCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/FWh7XyCODhey7epNmz/giphy.gif" height=50%/>
+  <img src="https://media1.tenor.com/m/d87Btw5yePAAAAAd/shanks-one.gif" height=50%/>
 </p>
 
 <h3 align="center">Software Engineer | ITE Student</h3>
