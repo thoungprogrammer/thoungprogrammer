@@ -1,4 +1,4 @@
-<img width="640" height="356" alt="image" src="https://github.com/user-attachments/assets/8a32c159-307e-43d4-a3eb-52511cca27af" /><img width="640" height="356" alt="image" src="https://github.com/user-attachments/assets/b8a75a91-eec6-46ee-bf5a-7354708e8525" /># Hi, I'm Morn Chanthoung 👋
+# Hi, I'm Morn Chanthoung 👋
 
 <p align="center">
   <img src="https://media1.tenor.com/m/d87Btw5yePAAAAAd/shanks-one.gif" height=50%/>
